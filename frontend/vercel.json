@@ -1,0 +1,10 @@
+{
+  "buildCommand": "CI=false REACT_APP_PUBLIC_DEMO=true npm run build",
+  "outputDirectory": "build",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://querymind-demo.onrender.com/api/:path*"
+    }
+  ]
+}
